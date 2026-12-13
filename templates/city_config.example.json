@@ -1,0 +1,51 @@
+{
+  "_note": "城市配置示例（北京版·30 景完整）。字段说明：title=片头大标题；city=城市名（封面印章取前两字）；closing=结尾词；seal=印章文字；intro_lines=介绍段逐行文字；opening_scene=开场地标编号（介绍段与结尾复用，不进入章节正文）；chapters=四章及所含景号（覆盖除 opening_scene 外的 29 景）；food_scenes=美食景编号（用 1.12s 长镜头）；scenes=30 景，每景含 n(1-30 连续)/label(逐镜标签字)/subject(首帧主体)/bg(纯色背景)/motion(动态镜英文描述)。",
+  "city": "北京",
+  "title": "中国·北京",
+  "closing": "千年京华",
+  "seal": "北京",
+  "intro_lines": [
+    "三千年建城，八百年建都",
+    "山河 · 京华 · 烟火，都装进一个圆里"
+  ],
+  "opening_scene": 1,
+  "chapters": [
+    { "name": "山 河", "scenes": [3, 4, 5, 6, 7, 8, 9] },
+    { "name": "京 华", "scenes": [2, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19] },
+    { "name": "烟 火", "scenes": [20, 21, 22, 23, 24, 25, 26, 27] },
+    { "name": "京 城", "scenes": [28, 29, 30] }
+  ],
+  "food_scenes": [20, 21, 22, 23, 24, 25, 26, 27],
+  "scenes": [
+    { "n": 1,  "label": "故宫太和殿", "bg": "深红色",   "subject": "故宫太和殿金色琉璃瓦屋顶微距，脊兽与金瓦弧面", "motion": "golden sunlight sweeps across glazed tiles, dust motes drift" },
+    { "n": 2,  "label": "天坛祈年殿", "bg": "深蓝色",   "subject": "天坛祈年殿蓝色琉璃瓦三重檐圆顶微距", "motion": "soft light glides over blue tiles" },
+    { "n": 3,  "label": "八达岭长城", "bg": "灰蓝色",   "subject": "八达岭长城烽火台与城墙弧线微距，青砖", "motion": "morning mist drifts over stone bricks" },
+    { "n": 4,  "label": "慕田峪长城", "bg": "天蓝色",   "subject": "慕田峪长城敌楼与城墙垛口弧面微距", "motion": "clouds slowly pass over the watchtower" },
+    { "n": 5,  "label": "香山红叶",   "bg": "米白色",   "subject": "香山黄栌红叶堆叠成弧面微距，秋阳", "motion": "a leaf trembles, wind ripples through the canopy" },
+    { "n": 6,  "label": "玉渊潭樱花", "bg": "浅粉色",   "subject": "玉渊潭樱花花簇拱成弧顶微距", "motion": "petals drift and fall in slow motion" },
+    { "n": 7,  "label": "北海白塔",   "bg": "深绿色",   "subject": "北海白塔覆钵式塔顶弧面微距，白琉璃", "motion": "light sweeps across the white dome" },
+    { "n": 8,  "label": "颐和园昆明湖", "bg": "湖蓝色", "subject": "昆明湖荷叶与十七孔桥拱弧微距", "motion": "water ripples, lotus leaves sway gently" },
+    { "n": 9,  "label": "永定河卢沟桥", "bg": "灰金色", "subject": "卢沟桥石狮与桥拱弧线微距", "motion": "mist drifts over stone lions, water flows below" },
+    { "n": 10, "label": "故宫角楼",   "bg": "正红色",   "subject": "故宫角楼多重屋檐弧面微距，金瓦", "motion": "sunlight glides across layered eaves" },
+    { "n": 11, "label": "天安门城楼", "bg": "深红色",   "subject": "天安门重檐歇山顶弧面微距，红墙金瓦", "motion": "flag ripples, warm light sweeps the roof" },
+    { "n": 12, "label": "雍和宫",     "bg": "金黄色",   "subject": "雍和宫鎏金瓦顶与脊兽弧面微距", "motion": "incense smoke curls past the golden roof" },
+    { "n": 13, "label": "国子监辟雍", "bg": "墨绿色",   "subject": "国子监辟雍殿重檐圆顶弧面微距", "motion": "light travels over the glazed tiles" },
+    { "n": 14, "label": "恭王府花园", "bg": "米黄色",   "subject": "恭王府西洋门与琉璃瓦弧顶微距", "motion": "leaves drift past the carved arch" },
+    { "n": 15, "label": "景泰蓝",     "bg": "宝蓝色",   "subject": "景泰蓝掐丝珐琅瓶口弧面微距，蓝釉金线", "motion": "light glints across the enamel and gold wire" },
+    { "n": 16, "label": "京剧盔头",   "bg": "正红色",   "subject": "京剧盔头点翠绒球与金饰弧面微距", "motion": "pheasant feathers sway, sequins shimmer" },
+    { "n": 17, "label": "泥人张",     "bg": "暖棕色",   "subject": "泥人张彩塑顶部弧面微距，彩绘细节", "motion": "subtle rotation, light reveals painted texture" },
+    { "n": 18, "label": "北京胡同",   "bg": "灰砖色",   "subject": "胡同灰瓦屋顶连绵弧面微距，砖瓦", "motion": "slow push-in, a pigeon crosses the frame" },
+    { "n": 19, "label": "钟鼓楼",     "bg": "深青色",   "subject": "鼓楼灰瓦重檐弧面微距，夜色灯光", "motion": "light sweeps across tiles, sky slowly darkens" },
+    { "n": 20, "label": "北京烤鸭",   "bg": "深棕色",   "subject": "北京烤鸭枣红酥皮弧面微距，油光热气", "motion": "steam rises and curls, oil glistens" },
+    { "n": 21, "label": "炸酱面",     "bg": "米白色",   "subject": "炸酱面酱料与面条堆成弧面微距，菜码", "motion": "sauce glistens, steam rises slowly" },
+    { "n": 22, "label": "铜锅涮肉",   "bg": "暗红色",   "subject": "铜锅清汤与羊肉卷堆成弧面微距", "motion": "broth bubbles, steam curls upward" },
+    { "n": 23, "label": "豆汁焦圈",   "bg": "浅米色",   "subject": "豆汁碗与焦圈金黄弧面微距", "motion": "tiny bubbles surface, steam drifts" },
+    { "n": 24, "label": "驴打滚",     "bg": "暖黄色",   "subject": "驴打滚黄豆面弧面微距，层层馅料", "motion": "powder settles, slow push-in" },
+    { "n": 25, "label": "糖葫芦",     "bg": "正红色",   "subject": "冰糖葫芦串堆成弧面微距，红山楂糖衣", "motion": "sugar coating sparkles, droplets glisten" },
+    { "n": 26, "label": "豌豆黄",     "bg": "浅黄色",   "subject": "豌豆黄方块堆叠弧面微距，细腻质地", "motion": "light glides over the smooth surface" },
+    { "n": 27, "label": "爆肚",       "bg": "暖灰色",   "subject": "爆肚与麻酱小料弧面微距，热气", "motion": "steam rises, sesame sauce glistens" },
+    { "n": 28, "label": "国家体育场", "bg": "深灰色",   "subject": "鸟巢钢结构编织弧面微距，夜景灯光", "motion": "lights ripple across the steel lattice" },
+    { "n": 29, "label": "国家大剧院", "bg": "湖蓝色",   "subject": "国家大剧院钛钢椭球壳弧面微距，水面倒影", "motion": "water ripples, reflections shimmer" },
+    { "n": 30, "label": "央视大楼",   "bg": "天蓝色",   "subject": "央视总部大楼玻璃幕墙弧面微距，sky reflection", "motion": "clouds reflect and drift across the glass" }
+  ]
+}

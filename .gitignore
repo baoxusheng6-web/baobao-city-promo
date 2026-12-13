@@ -1,0 +1,19 @@
+# 生成产物
+clips/
+frames/
+out/
+*.mp4
+*.wav
+*.jpg
+*.jpeg
+*.png
+
+# 实际城市配置（示例配置 city_config.example.json 仍纳入版本管理）
+city_config.json
+prompts.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
